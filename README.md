@@ -1,69 +1,91 @@
-# React + TypeScript + Vite
+E-Commerce Cart Management
+Un projet React moderne de gestion de panier d'e-commerce développé avec Vite, TypeScript et Tailwind CSS.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Fonctionnalités
+Gestion complète du panier : Ajout, suppression, augmentation et diminution des quantités
 
-Currently, two official plugins are available:
+Persistance des données avec le hook useLocalStorage
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Composants réutilisables incluant des boutons personnalisés
 
-## Expanding the ESLint configuration
+Affichage en temps réel du total des produits et du prix
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Interface responsive et moderne avec Tailwind CSS
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Gestion d'état avancée avec les hooks React (useState, useEffect, useContext)
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🛠️ Technologies utilisées
+React 18 avec hooks personnalisés
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+TypeScript pour la typage statique
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Vite pour le build et le développement
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Tailwind CSS pour le styling.
+
+
+Lancez le serveur de développement :
+run projet :
+npm run dev
+pour afficher des produits :
+npx json-server data/db.json -p 8001
+
+
+🎯 Fonctionnalités principales
+Gestion du panier
+Ajout de produits au panier
+
+Augmentation/Diminution des quantités
+
+Suppression de produits
+
+Calcul du total en temps réel
+
+
+🎯 Fonctionnalités principales
+Gestion du panier
+Ajout de produits au panier
+
+Augmentation/Diminution des quantités
+
+Suppression de produits
+
+Calcul du total en temps réel
+
+Persistance des données
+Sauvegarde automatique dans le localStorage
+
+Récupération des données au chargement
+
+Interface utilisateur
+Indicateur de quantité dans le badge du panier
+
+Modals pour les actions critiques
+
+Design responsive avec Tailwind CSS
+
+🔧 Hooks personnalisés
+useLocalStorage
+Hook pour synchroniser l'état React avec le localStorage
+
+
+🎨 Composants personnalisés
+Button
+Composant bouton réutilisable avec plusieurs variantes
+
+
+
+🌟 Points techniques importants
+Typage strict avec TypeScript pour une meilleure maintenabilité
+
+Séparation des préoccupations avec des composants spécialisés
+
+Performance avec la memoization des composants
+
+Expérience utilisateur avec des feedbacks visuels
+
+
+Développé avec ❤️ en utilisant React, TypeScript et Tailwind CSS.
+
+
